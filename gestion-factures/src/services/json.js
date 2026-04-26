@@ -1,0 +1,8 @@
+module.exports = {
+  "articles": [
+    { "id": 1, "designation": "Ordinateur", "prix_unitaire": 5000, "categorie_id": 1 }
+  ],
+  "categories": [
+    { "id": 1, "nom": "Informatique" }
+  ]
+};

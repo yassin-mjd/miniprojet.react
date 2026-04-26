@@ -1,0 +1,16 @@
+{
+  "articles": [
+    { "id": 1, "designation": "Ordinateur", "prix_unitaire": 5000, "categorie_id": 1 },
+    { "id": 2, "designation": "Souris", "prix_unitaire": 150, "categorie_id": 1 },
+    { "id": 3, "designation": "Clavier", "prix_unitaire": 300, "categorie_id": 1 },
+    { "id": 4, "designation": "Écran 24\"", "prix_unitaire": 2000, "categorie_id": 1 },
+    { "id": 5, "designation": "Bureau", "prix_unitaire": 800, "categorie_id": 2 },
+    { "id": 6, "designation": "Chaise", "prix_unitaire": 600, "categorie_id": 2 }
+  ],
+  "categories": [
+    { "id": 1, "nom": "Informatique" },
+    { "id": 2, "nom": "Mobilier" }
+  ],
+  "factures": [],
+  "clients": []
+}
